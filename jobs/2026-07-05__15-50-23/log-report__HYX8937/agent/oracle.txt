@@ -1,3 +1,0 @@
-  File "/solution/solve.py", line 12
-    total += 1
-TabError: inconsistent use of tabs and spaces in indentation

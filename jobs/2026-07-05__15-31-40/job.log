@@ -1,3 +1,0 @@
-Building Docker image harbor-prebuilt:harbor-docker-egress-control-sidecar--b1e6760734a9e6f6 from /home/administrator/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/environments/docker/harbor-docker-egress-control-sidecar using /home/administrator/.local/share/uv/tools/harbor/lib/python3.14/site-packages/harbor/environments/docker/harbor-docker-egress-control-sidecar/Dockerfile at 2026-07-05 14:31:55.196711+00:00
-Skipping image OS validation for hb__b102da787a67cb9c59c10cbc3a8e0256: docker inspect returned 1
-Collecting main service artifacts
